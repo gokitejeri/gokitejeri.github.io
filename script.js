@@ -1,52 +1,10 @@
-// Idioma
-function setLanguage(lang) {
-  // Botões
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.lang === lang);
+// Track the existing Ads WhatsApp action without delaying or interrupting navigation.
+document.addEventListener("click", (event) => {
+  const link = event.target.closest?.("a[data-whatsapp]");
+  if (!link || typeof window.gtag !== "function" || location.hostname !== "gokitejeri.com") return;
+  window.gtag("event", "conversion", {
+    send_to: "AW-958541049/_0oMCLGttMscEPnZiMkD",
+    value: 1.0,
+    currency: "EUR"
   });
-
-  // Textos
-  document.querySelectorAll('.lang').forEach(el => {
-    if (el.classList.contains('lang-' + lang)) {
-      el.style.display = '';
-    } else {
-      el.style.display = 'none';
-    }
-  });
-
-  // Atualizar atributo lang do HTML
-  document.documentElement.lang = lang === 'en' ? 'en' : 'pt';
-}
-
-document.addEventListener('DOMContentLoaded', () => {
-  // Idioma default PT
-  setLanguage('pt');
-
-  // Clique nos botões de idioma
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      setLanguage(btn.dataset.lang);
-    });
-  });
-
-  // Botões "Mais informações"
-  document.querySelectorAll('.btn-more').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const targetSelector = btn.getAttribute('data-target') || '#detalhes-3dias';
-      const section = document.querySelector(targetSelector);
-      if (!section) return;
-
-      section.classList.remove('collapsed');
-      section.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
-  });
-
-  // Logo vai para o topo (já é #top no href, mas garantimos smooth)
-  const logoLink = document.querySelector('.logo');
-  if (logoLink) {
-    logoLink.addEventListener('click', (e) => {
-      e.preventDefault();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-  }
 });

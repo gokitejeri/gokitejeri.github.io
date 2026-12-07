@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gokitejeri.com/sitemap.xml

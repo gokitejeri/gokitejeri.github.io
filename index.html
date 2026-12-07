@@ -1,549 +1,87 @@
-<!DOCTYPE html>
-<html lang="pt">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-958541049"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-958541049');
-  </script>
-  <!-- Event snippet for Clic WhatsApp conversion -->
-  <script>
-    function gtag_report_conversion(url) {
-      var callback = function () {
-        if (typeof(url) != 'undefined') {
-          window.location = url;
-        }
-      };
-      gtag('event', 'conversion', {
-        'send_to': 'AW-958541049/_0oMCLGttMscEPnZiMkD',
-        'value': 1.0,
-        'currency': 'EUR',
-        'event_callback': callback
-      });
-      return false;
-    }
-  </script>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>GoKiteJeri — Escola de Kitesurf em Jericoacoara</title>
-
-  <!-- SEO -->
-  <meta name="description" content="GoKiteJeri é uma escola local de kitesurf em Jericoacoara. Aulas particulares, curso intensivo de 3 dias (9h), body drag, water start, downwind e experiências reais. Falamos PT, ES e EN." />
-  <meta name="keywords" content="kitesurf Jericoacoara, escola de kitesurf, aulas de kitesurf Jeri, curso intensivo kitesurf, body drag, water start, kitesurf para iniciantes, kitesurf Brasil, GoKiteJeri" />
-  <link rel="canonical" href="https://gokitejeri.com" />
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="GoKiteJeri — Escola de Kitesurf em Jericoacoara" />
-  <meta property="og:description" content="Aulas particulares de kitesurf, curso intensivo 3 dias, técnicas essenciais e experiências reais em Jericoacoara. Falamos PT, ES e EN." />
-  <meta property="og:image" content="https://gokitejeri.com/assets/img/hero.jpg" />
-  <meta property="og:url" content="https://gokitejeri.com" />
-  <meta property="og:type" content="website" />
-<link rel="stylesheet" href="styles.css" />
-
-<style>
-.cards-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-  gap:24px;
-  margin-top:32px;
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aulas particulares de kitesurf em Jericoacoara | GoKiteJeri</title>
+<meta name="description" content="Comece do zero ou evolua com aulas particulares, equipamento e transporte incluídos. Saímos de Jeri e escolhemos o spot conforme seu nível, o vento e a maré.">
+<link rel="canonical" href="https://gokitejeri.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://gokitejeri.com/">
+<link rel="alternate" hreflang="en" href="https://gokitejeri.com/en/">
+<link rel="alternate" hreflang="es" href="https://gokitejeri.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://gokitejeri.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aulas particulares de kitesurf em Jericoacoara | GoKiteJeri">
+<meta property="og:description" content="Comece do zero ou evolua com aulas particulares, equipamento e transporte incluídos. Saímos de Jeri e escolhemos o spot conforme seu nível, o vento e a maré.">
+<meta property="og:url" content="https://gokitejeri.com/">
+<meta property="og:image" content="https://gokitejeri.com/assets/img/c1.jpg">
+<meta name="theme-color" content="#103c3e">
+<link rel="stylesheet" href="/styles.css">
+<script>
+if (location.hostname === "gokitejeri.com") {
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag("js", new Date());
+  window.gtag("config", "AW-958541049");
+  const tag = document.createElement("script");
+  tag.async = true;
+  tag.src = "https://www.googletagmanager.com/gtag/js?id=AW-958541049";
+  document.head.appendChild(tag);
 }
-
-.card{
-  background:#fff;
-  border-radius:20px;
-  box-shadow:0 8px 24px rgba(0,0,0,0.08);
-  overflow:hidden;
-}
-
-.card-body{
-  padding:24px;
-}
-
-.card-body h3{
-  margin-top:0;
-  margin-bottom:12px;
-}
-
-.card-body p{
-  margin-bottom:12px;
-}
-
-.center{
-  text-align:center;
-  margin-top:18px;
-}
-
-.btn-whatsapp{
-  display:inline-block;
-  background:#25D366;
-  color:#fff;
-  text-decoration:none;
-  padding:12px 22px;
-  border-radius:999px;
-  font-weight:600;
-}
-</style>
-
+</script>
+<script src="/script.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsActivityLocation","name":"GoKiteJeri","url":"https://gokitejeri.com/","telephone":"+34 616 843 816","image":"https://gokitejeri.com/assets/img/c1.jpg","address":{"@type":"PostalAddress","addressLocality":"Jericoacoara","addressRegion":"CE","addressCountry":"BR"},"areaServed":["Jericoacoara","Guriú","Preá"]}</script>
 </head>
-  
-<body>
-  <!-- HEADER -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#top" class="logo">
-        <img src="assets/img/logo.jpg" alt="GoKiteJeri logo" />
-        <span>GoKiteJeri</span>
-      </a>
-
-      <nav class="main-nav">
-        <a href="#aulas">Aulas</a>
-        <a href="#detalhes-3dias">Pacote 3 dias</a>
-        <a href="#tecnicas">Técnicas</a>
-        <a href="#contato">Contato</a>
-      </nav>
-
-      <div class="lang-switch">
-        <button class="lang-btn active" data-lang="pt">🇧🇷 PT</button>
-        <button class="lang-btn" data-lang="en">🇬🇧 EN</button>
-      </div>
-    </div>
-  </header>
-
-  <main id="top">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-overlay"></div>
-      <div class="hero-content container">
-        <h1 class="lang lang-pt">Jeri. Vento. Liberdade.</h1>
-        <h1 class="lang lang-en">Jeri. Wind. Freedom.</h1>
-
-        <p class="hero-subtitle lang lang-pt">
-          Aulas particulares de kitesurf em Jericoacoara, com segurança e equipamento incluído.
-        </p>
-        <p class="hero-subtitle lang lang-en">
-          Private kitesurf lessons in Jericoacoara with safety and full equipment.
-        </p>
-
-        <div class="hero-actions">
-          <a class="btn btn-whatsapp" href="https://wa.me/34616843816" target="_blank" rel="noopener" onclick="gtag_report_conversion()">
-            💬 WhatsApp
-          </a>
-          <a class="btn btn-info" href="#aulas">
-            <span class="lang lang-pt">Ver opções</span>
-            <span class="lang lang-en">See options</span>
-          </a>
-        </div>
-
-        <p class="hero-note lang lang-pt">
-          Nossos instrutores · Experiência real em Jeri · PT · ES · EN
-        </p>
-        <p class="hero-note lang lang-en">
-          Local instructors · Real Jericoacoara experience · PT · ES · EN
-        </p>
-      </div>
-    </section>
-
-    <!-- AULAS / CARDS PRINCIPAIS -->
-    <section id="aulas" class="section">
-      <div class="container">
-        <h2 class="section-title">
-          <span class="lang lang-pt">Aulas & Experiências</span>
-          <span class="lang lang-en">Lessons & Experiences</span>
-        </h2>
-
-        <div class="cards-grid">
-          <!-- CARD 1: Curso 3 dias -->
-          <article class="card">
-            <img src="assets/img/c1.jpg" alt="Aula particular de kitesurf em Jericoacoara" class="card-img" />
-            <div class="card-body">
-              <h3 class="lang lang-pt">Curso Intensivo — 3 dias (9h)</h3>
-              <h3 class="lang lang-en">Intensive Course — 3 days (9h)</h3>
-
-              <p class="lang lang-pt">
-                Para começar do zero com segurança: 3 dias, 3h por dia, apoio total e equipamento incluído.
-              </p>
-              <p class="lang lang-en">
-                Start from zero safely: 3 days, 3h per day, full support and equipment included.
-              </p>
-
-              <div class="card-actions">
-                <button class="btn btn-info btn-more" data-target="#detalhes-3dias">
-                  <span class="lang lang-pt">Mais informações</span>
-                  <span class="lang lang-en">More info</span>
-                </button>
-                <a href="https://wa.me/34616843816" target="_blank" rel="noopener" class="btn btn-whatsapp" onclick="gtag_report_conversion()">
-                  <span class="lang lang-pt">Reservar</span>
-                  <span class="lang lang-en">Book now</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- CARD 2: Intermediário -->
-          <article class="card">
-            <img src="assets/img/c2.jpg" alt="Aulas intermediárias de kitesurf" class="card-img" />
-            <div class="card-body">
-              <h3 class="lang lang-pt">Intermediário & Progressão</h3>
-              <h3 class="lang lang-en">Intermediate & Progression</h3>
-
-              <p class="lang lang-pt">
-                Aperfeiçoe upwind, transições e controle em vento forte. Sessões 100% focadas em você.
-              </p>
-              <p class="lang lang-en">
-                Improve upwind, transitions and strong wind control. 100% focused coaching.
-              </p>
-
-              <div class="card-actions">
-                <button class="btn btn-info btn-more" data-target="#detalhes-3dias">
-                  <span class="lang lang-pt">Mais informações</span>
-                  <span class="lang lang-en">More info</span>
-                </button>
-                <a href="https://wa.me/34616843816" target="_blank" rel="noopener" class="btn btn-whatsapp" onclick="gtag_report_conversion()">
-                  <span class="lang lang-pt">Reservar</span>
-                  <span class="lang lang-en">Book now</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- CARD 3: Buggy & Lifestyle -->
-          <article class="card">
-            <img src="assets/img/c3.jpg" alt="Buggy e lifestyle em Jericoacoara" class="card-img" />
-            <div class="card-body">
-              <h3 class="lang lang-pt">Buggy & Lifestyle Jeri</h3>
-              <h3 class="lang lang-en">Buggy & Jeri Lifestyle</h3>
-
-              <p class="lang lang-pt">
-                Lagoas, pôr do sol e o lado autêntico de Jeri. Roteiros sob medida.
-              </p>
-              <p class="lang lang-en">
-                Lagoons, sunset and the real Jeri lifestyle. Custom experiences.
-              </p>
-
-              <div class="card-actions">
-                <button class="btn btn-info btn-more" data-target="#detalhes-3dias">
-                  <span class="lang lang-pt">Mais informações</span>
-                  <span class="lang lang-en">More info</span>
-                </button>
-                <a href="https://wa.me/34616843816" target="_blank" rel="noopener" class="btn btn-whatsapp" onclick="gtag_report_conversion()">
-                  <span class="lang lang-pt">Reservar</span>
-                  <span class="lang lang-en">Book now</span>
-                </a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- DETALHES CURSO 3 DIAS -->
-    <section id="detalhes-3dias" class="section details collapsed">
-      <div class="container">
-        <h2 class="section-title">
-          <span class="lang lang-pt">Pacote Intensivo — 3 dias (9h)</span>
-          <span class="lang lang-en">Intensive Package — 3 days (9h)</span>
-        </h2>
-
-        <div class="details-grid">
-          <div>
-            <h3 class="lang lang-pt">Dia 1 — Controle & segurança</h3>
-            <p class="lang lang-pt">
-              Teoria rápida na praia, montagem do equipamento, janelas de vento, regras de segurança
-              e primeiros exercícios de controle da pipa em terra. Base sólida para evoluir com calma.
-            </p>
-
-            <h3 class="lang lang-pt">Dia 2 — Body drag & leitura do spot</h3>
-            <p class="lang lang-pt">
-              Entramos na água sem prancha: body drag, recuperação da prancha, leitura do vento e das
-              condições locais. Confiança total antes de subir na prancha.
-            </p>
-
-            <h3 class="lang lang-pt">Dia 3 — Water start & primeiros bordos</h3>
-            <p class="lang lang-pt">
-              Hora de navegar: water start assistido, primeiros metros em ambos os bordos, controle
-              de velocidade e direção. Sempre com acompanhamento próximo e equipamento incluído.
-            </p>
-          </div>
-
-          <div>
-            <h3 class="lang lang-en">Day 1 — Control & safety</h3>
-            <p class="lang lang-en">
-              Quick beach theory, gear setup, wind window and safety rules, plus first kite control
-              drills on land. A strong base to progress with confidence.
-            </p>
-
-            <h3 class="lang lang-en">Day 2 — Body drag & spot reading</h3>
-            <p class="lang lang-en">
-              In the water without the board: body drag, board recovery, wind and spot reading.
-              Building real control before standing up.
-            </p>
-
-            <h3 class="lang lang-en">Day 3 — Water start & first rides</h3>
-            <p class="lang lang-en">
-              Time to ride: assisted water start, first runs on both tacks, speed and direction
-              control. Close support and all equipment included.
-            </p>
-          </div>
-        </div>
-
-        <p class="center">
-          <span class="price">R$ 3.000</span><br />
-          <span class="lang lang-pt">
-            3 dias · 3 horas por dia · 9h totais · Aula privada · Equipamento incluído.
-          </span>
-          <span class="lang lang-en">
-            3 days · 3 hours per day · 9h total · Private lesson · Equipment included.
-          </span>
-        </p>
-
-        <div class="center">
-          <a href="https://wa.me/34616843816" target="_blank" rel="noopener" class="btn btn-whatsapp" onclick="gtag_report_conversion()">
-            💬 <span class="lang lang-pt">Reservar no WhatsApp</span>
-            <span class="lang lang-en">Book on WhatsApp</span>
-          </a>
-        </div>
-      </div>
-    </section>
-<section class="section section-light">
-  <div class="container">
-    <h2 class="section-title">Serviços adicionais</h2>
-<section class="section section-light">
-<div class="container">
-
-<h2 class="section-title">
-<span class="lang lang-pt">Entenda o vento em Jericoacoara</span>
-<span class="lang lang-en">Understand the wind in Jericoacoara</span>
-<span class="lang lang-es">Entiende el viento en Jericoacoara</span>
-</h2>
-
-<div class="info-images">
-
-<img src="assets/img/ventos-alisios.jpg"
-alt="Temporada de kitesurf e ventos alísios no Ceará">
-
-<img src="assets/img/downwind-jericoacoara.jpg"
-alt="Rotas de downwind em Jericoacoara">
-
+<body id="top">
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<header><div class="bar wrap">
+<a class="brand" href="/"><img src="/assets/img/logo.jpg" width="34" height="34" alt="">GoKiteJeri</a>
+<nav class="navigation" aria-label="Menu principal"><a href="#aulas">Aulas</a>
+<a href="#detalhes-3dias">Curso de 3 dias</a>
+<a href="#mapa">Spots</a>
+<a href="#contato">Contato</a></nav>
+<nav class="langs" aria-label="Idiomas"><a href="/" lang="pt-BR" aria-label="Português" aria-current="page">PT</a>
+<a href="/en/" lang="en" aria-label="English">EN</a>
+<a href="/es/" lang="es" aria-label="Español">ES</a></nav>
+</div></header>
+<main id="main">
+<section class="hero"><div class="hero-layout wrap">
+<div><p class="eyebrow">Jeri. Vento. Liberdade.</p><h1>Aulas particulares de kitesurf em Jericoacoara</h1><p>Comece do zero ou evolua com aulas particulares, equipamento e transporte incluídos. Saímos de Jeri e escolhemos o spot conforme seu nível, o vento e a maré.</p>
+<div class="actions"><a class="button primary" href="#detalhes-3dias">Quero começar do zero</a><a class="button secondary" href="#progressao">Já velejo e quero evoluir</a></div>
+<a class="hero-wa" data-whatsapp href="https://wa.me/34616843816?text=Ol%C3%A1%2C%20GoKiteJeri!%20Quero%20consultar%20aulas%20de%20kitesurf.%0ADatas%20em%20Jeri%3A%0AN%C3%BAmero%20de%20pessoas%3A%0AN%C3%ADvel%20de%20kite%3A" target="_blank" rel="noopener">Consultar datas no WhatsApp</a>
 </div>
-
+<img class="hero-photo" src="/assets/img/c1.jpg" alt="Instrutor e aluna com a prancha após uma aula de kitesurf" width="1068" height="712" fetchpriority="high">
+</div></section>
+<div class="facts"><ul class="wrap"><li>1 aluno por instrutor</li>
+<li>Equipamento e transporte</li>
+<li>Aulas em PT, ES ou EN</li></ul></div>
+<section id="aulas"><div class="wrap">
+<h2>Escolha sua aula</h2><p class="intro">Do primeiro controle da pipa à próxima manobra, no seu ritmo.</p><div class="cards">
+<article class="card feature" id="detalhes-3dias"><p class="meta">9 horas · 3 horas por dia</p><h3>Curso particular de 3 dias</h3><p class="price">R$ 3.000 por pessoa</p><p>Para começar do zero: controle da pipa, segurança na água e primeiras tentativas de sair com a prancha. O avanço depende do seu ritmo e das condições.</p><a class="button" data-whatsapp href="https://wa.me/34616843816?text=Ol%C3%A1%2C%20GoKiteJeri!%20Quero%20consultar%20Consultar%20datas%20para%203%20dias.%0ADatas%20em%20Jeri%3A%0AN%C3%BAmero%20de%20pessoas%3A%0AN%C3%ADvel%20de%20kite%3A" target="_blank" rel="noopener">Consultar datas para 3 dias</a></article>
+<article class="card" id="aula-3h"><p class="meta">3 horas · nível iniciante</p><h3>Primeira aula particular</h3><p class="price">R$ 1.000 por pessoa</p><p>Tem só um dia em Jeri? Comece pelo controle da pipa e pelos fundamentos de segurança.</p><a class="button" data-whatsapp href="https://wa.me/34616843816?text=Ol%C3%A1%2C%20GoKiteJeri!%20Quero%20consultar%20Consultar%20datas%20para%203%20horas.%0ADatas%20em%20Jeri%3A%0AN%C3%BAmero%20de%20pessoas%3A%0AN%C3%ADvel%20de%20kite%3A" target="_blank" rel="noopener">Consultar datas para 3 horas</a></article>
+<article class="card" id="progressao"><p class="meta">3 horas · nível intermediário</p><h3>Aula de progressão</h3><p class="price">R$ 1.000 por pessoa</p><p>Retome de onde parou. Vamos trabalhar seu objetivo: waterstart, velejo contra o vento, transições ou controle em vento forte.</p><a class="button" data-whatsapp href="https://wa.me/34616843816?text=Ol%C3%A1%2C%20GoKiteJeri!%20Quero%20consultar%20Consultar%20datas%20para%20progress%C3%A3o.%0ADatas%20em%20Jeri%3A%0AN%C3%BAmero%20de%20pessoas%3A%0AN%C3%ADvel%20de%20kite%3A" target="_blank" rel="noopener">Consultar datas para progressão</a></article>
 </div>
-</section>
-    <div class="cards-grid">
-      <div class="card">
-        <div class="card-body">
-          <h3>Aluguel de material</h3>
-          <p>Kite, barra e prancha para riders com experiência.</p>
-          <p><strong>Valores:</strong><br>
-          R$180 por hora<br>
-          R$450 meio período<br>
-          R$700 dia completo</p>
-          <p><em>Disponível apenas para praticantes com autonomia.</em></p>
-          <div class="center">
-            <a href="https://wa.me/34616843816?text=Quero%20saber%20valores%20do%20aluguel%20de%20material" target="_blank" rel="noopener" class="btn btn-whatsapp" onclick="gtag_report_conversion()">Consultar no WhatsApp</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-body">
-          <h3>Downwind em Jericoacoara</h3>
-          <p>Experiência de downwind com apoio local, paisagens únicas e roteiro adaptado ao grupo.</p>
-          <p><strong>Valores:</strong><br>
-          A partir de R$700 (grupo)</p>
-          <p><em>Valores ajustados conforme número de pessoas e percurso.</em></p>
-          <div class="center">
-            <a href="https://wa.me/34616843816?text=Quero%20informacoes%20sobre%20downwind%20em%20Jeri" target="_blank" rel="noopener" class="btn btn-whatsapp" onclick="gtag_report_conversion()">Consultar disponibilidade</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-body">
-          <h3>Compra e venda de material</h3>
-          <p>Equipamentos Bullman e outros materiais selecionados.</p>
-          <p>Podemos orientar conforme o seu nível e estilo de navegação.</p>
-          <p><strong>Valores sob consulta</strong></p>
-          <div class="center">
-            <a href="https://wa.me/34616843816?text=Quero%20saber%20sobre%20material%20disponivel%20para%20compra" target="_blank" rel="noopener" class="btn btn-whatsapp" onclick="gtag_report_conversion()">Falar no WhatsApp</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-    <!-- SOBRE -->
-    <section id="sobre" class="section section-light">
-      <div class="container">
-        <h2 class="section-title">
-          <span class="lang lang-pt">Sobre a GoKiteJeri</span>
-          <span class="lang lang-en">About GoKiteJeri</span>
-        </h2>
-        <p class="lang lang-pt">
-          Escola local de kitesurf em Jericoacoara com foco em segurança, autenticidade e progresso real.
-          Trabalhamos com número limitado de alunos, atendimento próximo e equipamentos em dia.
-        </p>
-        <p class="lang lang-en">
-          Local kitesurf school in Jericoacoara focused on safety, authenticity and real progression.
-          Limited students per session, close support and quality equipment.
-        </p>
-      </div>
-    </section>
-
-    <!-- TÉCNICAS (NOVAS FOTOS) -->
-    <section id="tecnicas" class="section">
-      <div class="container">
-        <h2 class="section-title">
-          <span class="lang lang-pt">Técnicas que você aprende no curso</span>
-          <span class="lang lang-en">Key techniques you learn in the course</span>
-        </h2>
-
-        <div class="cards-grid">
-          <!-- Study Pool -->
-          <article class="card">
-            <img src="assets/img/study-pool.jpg" alt="Aluno em posição de controle estável com o kite" class="card-img" />
-            <div class="card-body">
-              <h3 class="lang lang-pt">Study Pool — Controle estável</h3>
-              <h3 class="lang lang-en">Study Pool — Stable control</h3>
-
-              <p class="lang lang-pt">
-                Posição horizontal com vento nas costas, kite estável e barra a meia altura.
-                Ajuda a sentir a tração com controle total antes de avançar.
-              </p>
-              <p class="lang lang-en">
-                Horizontal position with the wind on your back, kite parked and bar mid-height.
-                Builds feeling of steady pull with full control before the next step.
-              </p>
-
-              <div class="card-actions">
-                <button class="btn btn-info btn-more" data-target="#detalhes-3dias">
-                  <span class="lang lang-pt">Mais informações</span>
-                  <span class="lang lang-en">More info</span>
-                </button>
-                <a href="https://wa.me/34616843816" target="_blank" rel="noopener" class="btn btn-whatsapp" onclick="gtag_report_conversion()">
-                  <span class="lang lang-pt">Reservar</span>
-                  <span class="lang lang-en">Book now</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Body Drag -->
-          <article class="card">
-            <img src="assets/img/body-drag.jpg" alt="Aluno praticando body drag na água" class="card-img" />
-            <div class="card-body">
-              <h3 class="lang lang-pt">Body Drag — Segurança na água</h3>
-              <h3 class="lang lang-en">Body Drag — Water safety</h3>
-
-              <p class="lang lang-pt">
-                Deslize na água sem prancha, controlando apenas o kite. Essencial para recuperar a prancha,
-                ganhar confiança e ler o spot com segurança.
-              </p>
-              <p class="lang lang-en">
-                Gliding in the water without the board, controlling only the kite. Essential for recovering
-                the board, reading the spot and feeling safe in real conditions.
-              </p>
-
-              <div class="card-actions">
-                <button class="btn btn-info btn-more" data-target="#detalhes-3dias">
-                  <span class="lang lang-pt">Mais informações</span>
-                  <span class="lang lang-en">More info</span>
-                </button>
-                <a href="https://wa.me/34616843816" target="_blank" rel="noopener" class="btn btn-whatsapp" onclick="gtag_report_conversion()">
-                  <span class="lang lang-pt">Reservar</span>
-                  <span class="lang lang-en">Book now</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Water Start -->
-          <article class="card">
-            <img src="assets/img/water-start.jpg" alt="Aluno realizando o primeiro water start" class="card-img" />
-            <div class="card-body">
-              <h3 class="lang lang-pt">Water Start — Primeiros rides</h3>
-              <h3 class="lang lang-en">Water Start — First rides</h3>
-
-              <p class="lang lang-pt">
-                Combinação perfeita de kite e prancha para sair da água e começar a deslizar.
-                Momento mais emocionante do curso, sempre assistido de perto.
-              </p>
-              <p class="lang lang-en">
-                The key moment: putting kite and board together to stand up and ride.
-                Always closely supervised for safe, fun first runs.
-              </p>
-
-              <div class="card-actions">
-                <button class="btn btn-info btn-more" data-target="#detalhes-3dias">
-                  <span class="lang lang-pt">Mais informações</span>
-                  <span class="lang lang-en">More info</span>
-                </button>
-                <a href="https://wa.me/34616843816" target="_blank" rel="noopener" class="btn btn-whatsapp" onclick="gtag_report_conversion()">
-                  <span class="lang lang-pt">Reservar</span>
-                  <span class="lang lang-en">Book now</span>
-                </a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- BANNER CAPA -->
-    <section class="section banner-capa">
-      <div class="container">
-        <img src="assets/img/capa.jpg" alt="Idiomas e contato GoKiteJeri" />
-      </div>
-    </section>
-
-    <!-- ONDE ESTAMOS (MAPA) -->
-    <section id="mapa" class="section section-light">
-      <div class="container">
-        <h2 class="section-title">
-          <span class="lang lang-pt">Onde estamos</span>
-          <span class="lang lang-en">Where we are</span>
-        </h2>
-        <div class="map-wrapper">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4022.187219608566!2d-40.516!3d-2.796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ebd0dd9b9e5d6%3A0xXXXXXXXXXXXXXXX!2sJericoacoara!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            title="Localização Jericoacoara"
-          ></iframe>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTATO -->
-    <section id="contato" class="section">
-      <div class="container">
-        <h2 class="section-title">
-          <span class="lang lang-pt">Contato & Reservas</span>
-          <span class="lang lang-en">Contact & Bookings</span>
-        </h2>
-
-        <p><strong>WhatsApp:</strong> <a href="https://wa.me/34616843816" target="_blank" rel="noopener" onclick="gtag_report_conversion()">+34 616 843 816</a></p>
-        <p><strong>Email:</strong> <a href="mailto:igorbizai@gmail.com">igorbizai@gmail.com</a></p>
-        <p><strong>Local:</strong> Jericoacoara, CE — Brasil</p>
-
-        <a href="https://wa.me/34616843816" target="_blank" rel="noopener" class="btn btn-whatsapp" onclick="gtag_report_conversion()">
-          💬 <span class="lang lang-pt">Falar no WhatsApp</span>
-          <span class="lang lang-en">Chat on WhatsApp</span>
-        </a>
-      </div>
-    </section>
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="container">
-      © 2025 GoKiteJeri — Escola de Kitesurf em Jericoacoara
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
+</div></section>
+<section id="mapa" class="spots"><div class="wrap split">
+<div><h2>De Jeri para o spot do dia</h2><p>A GoKiteJeri é uma escola local, com aulas em português, espanhol e inglês. Guriú e Preá são opções: escolhemos o local conforme o nível do aluno, o vento e a maré. Combinamos a retirada na pousada e o horário pelo WhatsApp.</p><a class="button" data-whatsapp href="https://wa.me/34616843816?text=Ol%C3%A1%2C%20GoKiteJeri!%20Quero%20consultar%20aulas%20de%20kitesurf.%0ADatas%20em%20Jeri%3A%0AN%C3%BAmero%20de%20pessoas%3A%0AN%C3%ADvel%20de%20kite%3A" target="_blank" rel="noopener">Consultar datas no WhatsApp</a></div>
+<img src="/assets/img/c2.jpg" alt="Instrutor e aluna de kitesurf na água" width="1068" height="712" loading="lazy" decoding="async">
+</div></section>
+<section id="tecnicas"><div class="wrap faq">
+<h2>O que você pratica no curso</h2><ol class="steps"><li><strong>Controle da pipa</strong><p>Montagem, vento e exercícios de controle.</p></li>
+<li><strong>Segurança na água</strong><p>Deslocamento sem prancha e recuperação da prancha.</p></li>
+<li><strong>Primeiras saídas</strong><p>Prática de waterstart e primeiros metros quando estiver pronto.</p></li></ol>
+</div></section>
+<section id="perguntas" class="spots"><div class="wrap faq">
+<h2>Antes da primeira aula</h2><details><summary>Preciso ter experiência?</summary><p>Não. O curso de 9 horas e a primeira aula de 3 horas são opções para quem nunca praticou. Conte se você já fez aulas e se sabe nadar.</p></details>
+<details><summary>O que está incluído?</summary><p>A instrução particular, o equipamento de aula e o transporte combinado a partir de Jeri.</p></details>
+<details><summary>Como faço a reserva?</summary><p>Mande suas datas, número de pessoas e nível no WhatsApp. Confirmamos a disponibilidade e passamos as instruções do sinal. O clique no WhatsApp não confirma a vaga.</p></details>
+<details><summary>E se mudarem as condições?</summary><p>Confirmamos o local e o horário conforme o vento e a maré. Pergunte sobre reagendamento antes de pagar o sinal.</p></details>
+</div></section>
+<section class="extras"><div class="wrap"><h2>Mais para quem vem a Jeri</h2><div class="cards">
+<article class="card"><h3>Downwind guiado</h3><p>Percursos como Jeri–Guriú e Preá–Jeri, conforme o grupo e as condições.</p><a class="extra-link" data-whatsapp href="https://wa.me/34616843816?text=Ol%C3%A1%2C%20GoKiteJeri!%20Quero%20consultar%20downwind%20guiado.%0ADatas%20em%20Jeri%3A%0AN%C3%BAmero%20de%20pessoas%3A%0AN%C3%ADvel%20de%20kite%3A" target="_blank" rel="noopener">Consultar no WhatsApp</a></article>
+<article class="card"><h3>Aluguel de material</h3><p>Para quem já veleja com autonomia. R$ 180/h, R$ 450 meio período ou R$ 700 o dia.</p><a class="extra-link" data-whatsapp href="https://wa.me/34616843816?text=Ol%C3%A1%2C%20GoKiteJeri!%20Quero%20consultar%20aluguel%20de%20material.%0ADatas%20em%20Jeri%3A%0AN%C3%BAmero%20de%20pessoas%3A%0AN%C3%ADvel%20de%20kite%3A" target="_blank" rel="noopener">Consultar no WhatsApp</a></article>
+<article class="card"><h3>Material e experiências</h3><p>Consulte equipamento à venda ou opções de buggy e passeios.</p><a class="extra-link" data-whatsapp href="https://wa.me/34616843816?text=Ol%C3%A1%2C%20GoKiteJeri!%20Quero%20consultar%20material%20%C3%A0%20venda%20ou%20passeios%20de%20buggy.%0ADatas%20em%20Jeri%3A%0AN%C3%BAmero%20de%20pessoas%3A%0AN%C3%ADvel%20de%20kite%3A" target="_blank" rel="noopener">Consultar no WhatsApp</a></article>
+</div></div></section>
+</main>
+<footer id="contato"><div class="wrap"><h2>Vamos combinar sua aula?</h2><div class="links"><a class="button primary" data-whatsapp href="https://wa.me/34616843816?text=Ol%C3%A1%2C%20GoKiteJeri!%20Quero%20consultar%20aulas%20de%20kitesurf.%0ADatas%20em%20Jeri%3A%0AN%C3%BAmero%20de%20pessoas%3A%0AN%C3%ADvel%20de%20kite%3A" target="_blank" rel="noopener">Consultar datas no WhatsApp</a><a href="mailto:igorbizai@gmail.com">igorbizai@gmail.com</a></div><p class="address">GoKiteJeri · Jericoacoara, Ceará, Brasil</p></div></footer>
+</body></html>
