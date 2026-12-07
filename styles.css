@@ -20,3 +20,11 @@ footer{background:#092e2f;color:#fff;padding:36px 0 25px}footer p{color:#d9e7e4}
 .lesson-cards #progressao{grid-column:1/-1}
 .lesson-cards #progressao:target{outline:3px solid #276a5c;outline-offset:3px}
 @media(min-width:631px){.lesson-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.lesson-cards .lesson-includes{font-size:.84rem;line-height:1.45;font-weight:750;color:#1f6254;margin-top:-.6rem}
+.booking-eyebrow{color:#276a5c;font-weight:850;letter-spacing:.08em;font-size:.79rem;text-transform:uppercase;margin:0 0 .65rem}
+.booking-info{align-items:start}
+.booking-steps{margin:0;padding:0;list-style:none;counter-reset:booking;display:grid;gap:9px}
+.booking-steps li{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px 12px 54px}
+.booking-steps li::before{counter-increment:booking;content:counter(booking);position:absolute;left:13px;top:13px;background:#d9efca;border-radius:999px;color:var(--ink);width:30px;height:30px;display:grid;place-items:center;font-weight:850}
+.booking-steps p{margin:3px 0 0;color:var(--muted);font-size:.93rem}
