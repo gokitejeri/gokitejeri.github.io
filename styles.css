@@ -20,3 +20,63 @@ footer{background:#092e2f;color:#fff;padding:36px 0 25px}footer p{color:#d9e7e4}
 .lesson-cards #progressao{grid-column:1/-1}
 .lesson-cards #progressao:target{outline:3px solid #276a5c;outline-offset:3px}
 @media(min-width:631px){.lesson-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.lesson-cards .lesson-includes{font-size:.84rem;line-height:1.45;font-weight:750;color:#1f6254;margin-top:-.6rem}
+.booking-eyebrow{color:#276a5c;font-weight:850;letter-spacing:.08em;font-size:.79rem;text-transform:uppercase;margin:0 0 .65rem}
+.booking-info{align-items:start}
+.booking-steps{margin:0;padding:0;list-style:none;counter-reset:booking;display:grid;gap:9px}
+.booking-steps li{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px 12px 54px}
+.booking-steps li::before{counter-increment:booking;content:counter(booking);position:absolute;left:13px;top:13px;background:#d9efca;border-radius:999px;color:var(--ink);width:30px;height:30px;display:grid;place-items:center;font-weight:850}
+.booking-steps p{margin:3px 0 0;color:var(--muted);font-size:.93rem}
+
+/* Local spot diagram and progression lesson */
+.booking-info .spot-map{grid-column:1/-1}
+.spot-map{margin:0;background:var(--ocean);color:#fff;border-radius:22px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;padding:12px;gap:clamp(12px,4vw,36px)}
+.spot-art{display:block;width:100%;height:auto}
+.spot-map figcaption{padding:10px 14px 10px 0}
+.spot-map figcaption strong,.spot-map figcaption span{display:block}
+.spot-map figcaption strong{font-size:clamp(1.13rem,2.8vw,1.42rem);line-height:1.25;margin-bottom:.45rem}
+.spot-map figcaption span{color:#e5f1e9;font-size:.94rem}
+.progress-more{display:inline-flex;align-items:center;min-height:44px;font-weight:780;text-underline-offset:.2em}
+#progressao .progress-more{margin-top:.45rem}
+.progress-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,56px);padding-block:clamp(36px,7vw,88px)}
+.progress-hero h1{font-size:clamp(2.12rem,4.9vw,4rem)}
+.progress-box{background:#edf4db;border-radius:22px;color:var(--ink);padding:clamp(17px,3vw,28px)}
+.progress-hero .progress-box p{color:var(--ink)}
+.progress-fact{font-weight:750;font-size:.89rem;margin-bottom:.35rem}
+.progress-price{font-size:clamp(1.4rem,4vw,2.15rem);font-weight:850;line-height:1.2;margin-bottom:.5rem}
+.progress-box .button{background:var(--ocean);color:#fff}
+.progress-goals .meta{color:#276a5c}
+@media(max-width:630px){.progress-layout,.spot-map{grid-template-columns:1fr}.spot-map figcaption{padding:0 5px 7px}.progress-box .button{width:100%}}
+
+/* Existing lesson photos, kept away from pricing. */
+.steps--photos li{min-width:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;padding:0}
+.steps--photos img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 58%}
+.steps--photos img[src$="water-start.jpg"]{object-position:center 65%}
+.steps--photos li div{padding:13px 14px 16px}
+@media(max-width:630px){
+  .steps--photos li{display:block;position:relative;padding-inline-start:35%;min-height:105px}
+  .steps--photos img{position:absolute;inset:0 auto 0 0;width:35%;height:100%;aspect-ratio:auto}
+  .steps--photos li div{padding:12px}
+}
+
+/* Editorial features: lightweight artwork, with copy as accessible HTML. */
+.wind-feature{background:#eef2df}
+.downwind-feature{background:#093639;color:#fff}
+.story-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,68px);align-items:center}
+.story-art{display:block;width:100%;height:auto}
+.story-copy h2{text-wrap:balance}
+.story-copy>p:not(.eyebrow,.booking-eyebrow){max-width:57ch}
+.wind-facts{margin:1.2rem 0;display:flex;flex-wrap:wrap;gap:8px}
+.wind-facts div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 13px;flex:1 0 135px}
+.wind-facts dt{font-size:.79rem;font-weight:750;color:var(--muted)}
+.wind-facts dd{margin:0;font-size:1.14rem;font-weight:850}
+.story-links{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.story-source{display:inline-flex;align-items:center;min-height:44px;font-size:.89rem;text-underline-offset:.2em}
+.route-figure{margin:0}
+.route-figure figcaption{color:#c9e4d9;font-size:.85rem;margin-top:.6rem}
+.route-list{list-style:none;margin:1.1rem 0 0;padding:0;display:grid;gap:8px}
+.route-list li{background:#104649;border:1px solid #4e7c78;border-radius:14px;padding:8px 12px;display:flex;align-items:center;justify-content:space-between;gap:6px 10px;flex-wrap:wrap}
+.route-list strong{font-weight:850}
+.route-list .button{color:#17311f;background:var(--lime);font-size:.87rem;min-height:44px}
+@media(max-width:700px){.story-layout{grid-template-columns:1fr}.downwind-feature .route-figure{order:1}.story-links .button{max-width:100%}}
