@@ -80,3 +80,13 @@ footer{background:#092e2f;color:#fff;padding:36px 0 25px}footer p{color:#d9e7e4}
 .route-list strong{font-weight:850}
 .route-list .button{color:#17311f;background:var(--lime);font-size:.87rem;min-height:44px}
 @media(max-width:700px){.story-layout{grid-template-columns:1fr}.downwind-feature .route-figure{order:1}.story-links .button{max-width:100%}}
+
+/* Original coastal illustrations; routes and booking information remain readable HTML. */
+.story-art.original-art{border-radius:16px}
+.downwind-feature .story-layout{grid-template-columns:minmax(0,1fr);gap:clamp(18px,3vw,32px)}
+.downwind-feature .route-figure a{display:inline-block;color:inherit;text-underline-offset:.2em;margin-inline-start:.45em;padding:.65em 0}
+@media(min-width:701px){.downwind-feature .story-copy{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(24px,5vw,68px)}.downwind-feature .story-copy>p,.downwind-feature .story-copy>h2{grid-column:1}.downwind-feature .route-list{grid-column:2;grid-row:1/4;align-self:center;margin-top:0}}
+
+#tecnicas .steps--photos strong::before{content:none}
+#tecnicas .steps--photos p{padding-right:0}
+@media(max-width:630px){.steps--photos img[src$="body-drag.jpg"]{object-position:19% 58%}}
