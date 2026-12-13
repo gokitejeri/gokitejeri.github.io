@@ -90,3 +90,17 @@ footer{background:#092e2f;color:#fff;padding:36px 0 25px}footer p{color:#d9e7e4}
 #tecnicas .steps--photos strong::before{content:none}
 #tecnicas .steps--photos p{padding-right:0}
 @media(max-width:630px){.steps--photos img[src$="body-drag.jpg"]{object-position:19% 58%}}
+
+/* Dedicated course and downwind pages */
+.service-crumb{margin:0 0 1.4rem;font-size:.9rem;color:inherit}
+.service-crumb a{color:inherit;text-decoration:underline;text-underline-offset:.15em}
+.service-page .navigation a[aria-current=page]{text-decoration:underline;text-underline-offset:.25em}
+.service-route-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.service-promo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,20rem);gap:clamp(1rem,4vw,3rem);align-items:center}
+.service-promo .faq{width:100%}
+.service-poster{margin:0 auto;max-width:20rem}
+.service-poster img{display:block;width:100%;height:auto;border-radius:1rem}
+.service-poster figcaption{font-size:.82rem;margin-top:.55rem}
+.service-closing{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.service-closing h2,.service-closing p{margin:.25rem 0;color:inherit}
+@media(max-width:650px){.service-route-cards,.service-promo{grid-template-columns:1fr}.service-page .progress-hero .actions{align-items:stretch}}
